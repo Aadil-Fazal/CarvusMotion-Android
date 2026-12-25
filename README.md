@@ -56,6 +56,10 @@
 
 <div align="center">
 
+<a href="https://github.com/Aadil-Fazal/CarvusMotion-Android/releases/download/v1.0.0/carvusmotion_motion_design_9x16.mp4">
+  <img src="https://img.shields.io/badge/WATCH_40s_KEYNOTE_FILM-9:16_MOTION_DESIGN-FF76B8?style=for-the-badge&logo=youtube&logoColor=09090D" alt="Watch 40s Motion Design Film" />
+</a>
+&nbsp;&nbsp;
 <a href="https://github.com/Aadil-Fazal/CarvusMotion-Android/releases/download/v1.0.0/carvusmotion_reel_9x16.mp4">
   <img src="https://img.shields.io/badge/WATCH_9:16_REEL-MUSIC_%2B_SFX_EDITION-00D9E8?style=for-the-badge&logo=youtube&logoColor=09090D" alt="Watch 9:16 Reel" />
 </a>
@@ -68,6 +72,7 @@
 
 <table>
   <tr>
+    <td align="center"><b>40s Keynote Motion Design Film</b><br/><a href="carvusmotion_motion_design_9x16.mp4"><code>carvusmotion_motion_design_9x16.mp4</code></a><br/><sub>1080×1920 • Tilted phone, glass notification, download route, 3D &amp; 4K export</sub></td>
     <td align="center"><b>Vertical 9:16 Reel (Music + SFX)</b><br/><a href="carvusmotion_reel_9x16.mp4"><code>carvusmotion_reel_9x16.mp4</code></a><br/><sub>1080×1920 • 120 BPM beat, kick, hi-hat, whooshes &amp; chimes</sub></td>
     <td align="center"><b>Widescreen 16:9 Guide</b><br/><a href="carvusmotion_guide.mp4"><code>carvusmotion_guide.mp4</code></a><br/><sub>1920×1080 • Step-by-step download &amp; edit walkthrough</sub></td>
   </tr>
