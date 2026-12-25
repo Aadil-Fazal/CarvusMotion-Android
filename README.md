@@ -52,6 +52,20 @@
 
 ---
 
+## Motion-Graphics Video Guide — Download & How to Edit
+
+<div align="center">
+
+<a href="https://github.com/Aadil-Fazal/CarvusMotion-Android/releases/download/v1.0.0/carvusmotion_guide.mp4">
+  <img src="https://img.shields.io/badge/WATCH_VIDEO_GUIDE-1080p_MOTION_GRAPHICS-FF76B8?style=for-the-badge&logo=youtube&logoColor=09090D" alt="Watch Video Guide" />
+</a>
+
+<sub>Includes step-by-step animated walkthrough: <b>Download APK</b> → <b>Sign in with Carvus ID</b> → <b>Edit with Text FX, Glow, Glitch &amp; 588 Effects</b> → <b>3D / Blender &amp; Export 4K</b>.<br/>Direct video file: <a href="carvusmotion_guide.mp4"><code>carvusmotion_guide.mp4</code></a> (2.57 MB, 1080p 30fps)</sub>
+
+</div>
+
+---
+
 ## One App. Three Native Experiences.
 
 CarvusMotion dynamically adapts its entire interface, navigation, and workspace to the device you are using.
