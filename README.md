@@ -1,108 +1,107 @@
 <div align="center">
 
-<!-- Animated Hero Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:09090D,35:006B78,70:00D9E8,100:BCA7F8&height=230&section=header&text=CarvusMotion&fontSize=72&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Independent%20Creative%20Studio%20%E2%80%A2%20Crafted%20by%20Aadil%20Fazal&descAlignY=62&descSize=19" width="100%" alt="CarvusMotion Banner" />
+<!-- RETRO SYNTHWAVE ANIMATED HERO BANNER -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:09090D,25:2B1055,55:FF5E9C,80:00D9E8,100:FFE047&height=260&section=header&text=CARVUSMOTION&fontSize=76&fontColor=FFFFFF&animation=blinking&fontAlignY=38&desc=%E2%96%88%20RETRO%20FUTURE%20CREATIVE%20STUDIO%20%E2%80%A2%20BY%20AADIL%20FAZAL%20%E2%96%88&descAlignY=63&descSize=19" width="100%" alt="CarvusMotion Retro Hero" />
 
 <br/>
 
-<!-- Official CarvusMotion Logo -->
-<img src="CarvusMotion.png" width="128" alt="CarvusMotion Official Logo" />
+<!-- OFFICIAL LOGO -->
+<img src="CarvusMotion.png" width="136" alt="CarvusMotion Official Logo" />
 
 <br/><br/>
 
-<!-- Animated Typing Tagline -->
+<!-- RETRO ARCADE TYPING SVG -->
 <a href="https://github.com/Aadil-Fazal/CarvusMotion-Android/releases/latest">
-  <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=24&duration=2600&pause=900&color=00D9E8&center=true&vCenter=true&width=760&lines=Edit+videos.+Grade+color.+Design+like+a+pro.;588+Effects+Across+17+Studio+Categories.;Built+for+Phone%2C+Tablet+%26+Chrome+OS.;3D+%2F+Blender+Studio+%2B+Carvus+Liquid+Dock.;Created+Independently+by+Aadil+Fazal." alt="Typing Tagline" />
+  <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&weight=700&size=15&duration=2600&pause=900&color=00D9E8&center=true&vCenter=true&width=780&lines=PLAYER+1%3A+AADIL+FAZAL;588+EFFECTS.+17+CATEGORIES.;TRUE+PICTURE-INSIDE-TEXT+MEDIA+FILL;CARVUS+STOCK+%2B+PIXABAY+LIVE;3D+%2F+BLENDER+%2B+CHROME+OS+STUDIO;PRESS+START+TO+EDIT+IN+4K!" alt="CarvusMotion Arcade Tagline" />
 </a>
 
-<br/>
+<br/><br/>
 
-<!-- Status & Tech Badges -->
+<!-- RETRO NEON CTA BUTTONS -->
 <p>
   <a href="https://github.com/Aadil-Fazal/CarvusMotion-Android/releases/latest">
-    <img src="https://img.shields.io/badge/DOWNLOAD_APK-v1.2.0_SIGNED-00D9E8?style=for-the-badge&logo=android&logoColor=09090D" alt="Download APK" />
+    <img src="https://img.shields.io/badge/%E2%96%B6%20DOWNLOAD%20APK-v1.2.1_SIGNED-00D9E8?style=for-the-badge&logo=android&logoColor=09090D" alt="Download APK" />
   </a>
+  &nbsp;
   <a href="https://carvus-id.vercel.app">
-    <img src="https://img.shields.io/badge/CARVUS_ID-LIVE_CLOUD_AUTH-34D399?style=for-the-badge&logo=vercel&logoColor=09090D" alt="Carvus ID Live" />
+    <img src="https://img.shields.io/badge/%E2%9A%A1%20CARVUS%20ID-LIVE%20CLOUD-FF5E9C?style=for-the-badge&logo=vercel&logoColor=FFFFFF" alt="Carvus ID Live" />
+  </a>
+  &nbsp;
+  <a href="https://github.com/Aadil-Fazal/CarvusMotion-Android/releases/download/v1.0.0/carvusmotion_reel_9x16.mp4">
+    <img src="https://img.shields.io/badge/%F0%9F%8E%AC%20PLAY%209:16%20REEL-MUSIC%20%2B%20SFX-FFE047?style=for-the-badge&logo=youtube&logoColor=09090D" alt="Play 9:16 Reel" />
   </a>
 </p>
+
+<!-- RETRO SPEC CHIPS -->
 <p>
-  <img src="https://img.shields.io/badge/Android-10%E2%80%9316%2B_(API_29%E2%80%9336)-1D1B20?style=flat-square&logo=android&logoColor=00D9E8" />
-  <img src="https://img.shields.io/badge/Architecture-arm64--v8a-1D1B20?style=flat-square" />
-  <img src="https://img.shields.io/badge/Effects-588_in_17_Categories-1D1B20?style=flat-square" />
-  <img src="https://img.shields.io/badge/Themes-Midnight_Dark_%26_Soft_Ivory_Light-1D1B20?style=flat-square" />
-  <img src="https://img.shields.io/badge/Creator-Aadil_Fazal-FF76B8?style=flat-square" />
+  <img src="https://img.shields.io/badge/PLATFORM-ANDROID_10%E2%80%9316%2B-18171F?style=flat-square&logo=android&logoColor=00D9E8" />
+  <img src="https://img.shields.io/badge/ARCH-arm64--v8a-18171F?style=flat-square" />
+  <img src="https://img.shields.io/badge/FX_VAULT-588_EFFECTS-18171F?style=flat-square" />
+  <img src="https://img.shields.io/badge/STOCK-PIXABAY_24H_CACHE-18171F?style=flat-square" />
+  <img src="https://img.shields.io/badge/SHIELD-RSA--2048_%2B_R8-18171F?style=flat-square" />
+  <img src="https://img.shields.io/badge/CREATOR-AADIL_FAZAL-BCA7F8?style=flat-square" />
 </p>
+
+```text
+╔══════════════════════════════════════════════════════════════════════╗
+║   ★  CARVUSMOTION ANDROID  //  EDITION v1.2.1  //  READY TO EDIT  ★  ║
+║   "Built independently by Aadil Fazal — zero fluff, pure motion."    ║
+╚══════════════════════════════════════════════════════════════════════╝
+```
+
+</div>
+
+---
+
+## ▶ PLAY THE OFFICIAL 9:16 REEL (`carvusmotion_reel_9x16.mp4`)
+
+<div align="center">
+
+<!-- GitHub native inline video player URL (renders playable MP4 on GitHub!) -->
+
+https://github.com/Aadil-Fazal/CarvusMotion-Android/releases/download/v1.0.0/carvusmotion_reel_9x16.mp4
 
 <br/>
 
-> **CarvusMotion Android** is an independent, next-generation creative studio created by **Aadil Fazal** to empower editors, students, filmmakers, and designers on **Phones, Tablets, and Chrome OS** — combining multi-track video editing, a 588-effect studio library, 3D / Blender orbit workspace, kinetic typography, color & audio balancing, Canva-style templates, and a live 200-sound SFX vault in one beautifully crafted app.
+<sub>
+  If your browser blocks inline playback, <a href="carvusmotion_reel_9x16.mp4"><b>click here to play <code>carvusmotion_reel_9x16.mp4</code></b></a> (1080×1920 • 120 BPM electronic music + whoosh &amp; chime SFX).<br/>
+  Also watch:
+  <a href="https://github.com/Aadil-Fazal/CarvusMotion-Android/releases/download/v1.0.0/carvusmotion_motion_design_9x16.mp4"><b>40s Keynote Motion Design Film (9:16)</b></a>
+  &nbsp;•&nbsp;
+  <a href="https://github.com/Aadil-Fazal/CarvusMotion-Android/releases/download/v1.0.0/carvusmotion_guide.mp4"><b>Widescreen Guide (16:9)</b></a>
+</sub>
 
 </div>
 
 ---
 
-## Download & Install
+## ⚡ QUICK START — 3 STEPS TO EDIT
 
-| Package | Best For | Security | Download |
-|---|---|---|---|
-| **`CarvusMotion-release.apk`** | Direct install on Android phones, tablets & Chromebooks (`arm64-v8a`) | **Signed RSA-2048 • R8 Obfuscated • HTTPS Only** | [**Download APK (v1.2.0)**](https://github.com/Aadil-Fazal/CarvusMotion-Android/releases/latest) |
-
-> **Tip:** On Android, enable *"Install unknown apps"* for your browser once when installing the APK directly. CarvusMotion supports **Android 10 through Android 16+** and works smoothly both **online with Carvus ID** (`https://carvus-id.vercel.app`) and **offline**.
-
----
-
-## Motion-Graphics Video Guides — Download & How to Edit
-
-<div align="center">
-
-<a href="https://github.com/Aadil-Fazal/CarvusMotion-Android/releases/download/v1.0.0/carvusmotion_motion_design_9x16.mp4">
-  <img src="https://img.shields.io/badge/WATCH_40s_KEYNOTE_FILM-9:16_MOTION_DESIGN-FF76B8?style=for-the-badge&logo=youtube&logoColor=09090D" alt="Watch 40s Motion Design Film" />
-</a>
-&nbsp;&nbsp;
-<a href="https://github.com/Aadil-Fazal/CarvusMotion-Android/releases/download/v1.0.0/carvusmotion_reel_9x16.mp4">
-  <img src="https://img.shields.io/badge/WATCH_9:16_REEL-MUSIC_%2B_SFX_EDITION-00D9E8?style=for-the-badge&logo=youtube&logoColor=09090D" alt="Watch 9:16 Reel" />
-</a>
-&nbsp;&nbsp;
-<a href="https://github.com/Aadil-Fazal/CarvusMotion-Android/releases/download/v1.0.0/carvusmotion_guide.mp4">
-  <img src="https://img.shields.io/badge/WATCH_16:9_GUIDE-1080p_WIDESCREEN-BCA7F8?style=for-the-badge&logo=youtube&logoColor=09090D" alt="Watch 16:9 Guide" />
-</a>
-
-<br/><br/>
-
-<table>
-  <tr>
-    <td align="center"><b>40s Keynote Motion Design Film</b><br/><a href="carvusmotion_motion_design_9x16.mp4"><code>carvusmotion_motion_design_9x16.mp4</code></a><br/><sub>1080×1920 • Tilted phone, glass notification, download route, 3D &amp; 4K export</sub></td>
-    <td align="center"><b>Vertical 9:16 Reel (Music + SFX)</b><br/><a href="carvusmotion_reel_9x16.mp4"><code>carvusmotion_reel_9x16.mp4</code></a><br/><sub>1080×1920 • 120 BPM beat, kick, hi-hat, whooshes &amp; chimes</sub></td>
-    <td align="center"><b>Widescreen 16:9 Guide</b><br/><a href="carvusmotion_guide.mp4"><code>carvusmotion_guide.mp4</code></a><br/><sub>1920×1080 • Step-by-step download &amp; edit walkthrough</sub></td>
-  </tr>
-</table>
-
-<sub>Includes animated walkthrough: <b>Download APK</b> → <b>Sign in with Carvus ID</b> → <b>Edit with Text FX, Glow, Glitch &amp; 588 Effects</b> → <b>3D / Blender &amp; Export 4K</b>.</sub>
-
-</div>
+| Step | Action | Details |
+|:---:|---|---|
+| **01** | **Download APK** | Grab [**`CarvusMotion-release.apk` (v1.2.1)**](https://github.com/Aadil-Fazal/CarvusMotion-Android/releases/latest) — signed RSA-2048 & R8 hardened (`arm64-v8a`) |
+| **02** | **Install & Sign In** | Allow *Install unknown apps* once → sign in via **`https://carvus-id.vercel.app`** (or tap *Continue offline*) |
+| **03** | **Create Magic** | Drop clips, tap **`Stock`** for Pixabay media, try **`Media Fill`** picture-inside-text, add **588 FX**, & hit **`Export 4K`**! |
 
 ---
 
-## One App. Three Native Experiences.
+## 🕹️ ARCADE SHOWCASE — ONE APP, THREE FORM FACTORS
 
-CarvusMotion dynamically adapts its entire interface, navigation, and workspace to the device you are using.
-
-### Google Pixel & Android Phones
+### 📱 Google Pixel & Android Phones
 <div align="center">
-  <img src="screenshots/framed/phone/02_home_dashboard.png" width="24%" alt="CarvusMotion Phone Home" />
-  <img src="screenshots/framed/phone/03_editor_liquid_dock.png" width="24%" alt="CarvusMotion Liquid Dock" />
-  <img src="screenshots/framed/phone/04_canva_templates.png" width="24%" alt="CarvusMotion Canva Templates" />
-  <img src="screenshots/framed/phone/05_text_studio_effects.png" width="24%" alt="CarvusMotion Text Studio" />
+  <img src="screenshots/framed/phone/01_welcome_carvus_id.png" width="24%" alt="Google Pixel Welcome" />
+  <img src="screenshots/framed/phone/02_home_dashboard.png" width="24%" alt="Google Pixel Home" />
+  <img src="screenshots/framed/phone/03_editor_liquid_dock.png" width="24%" alt="Google Pixel Liquid Dock" />
+  <img src="screenshots/framed/phone/05_text_studio_effects.png" width="24%" alt="Google Pixel Text Studio" />
 </div>
 
-### Android Tablets
+### 📲 Android Tablets (Landscape Studio)
 <div align="center">
-  <img src="screenshots/framed/tablet/02_home_tablet_dark.png" width="48%" alt="Tablet Midnight Studio" />
-  <img src="screenshots/framed/tablet/04_editor_tablet_centered_dock.png" width="48%" alt="Tablet Editor Centered Dock" />
+  <img src="screenshots/framed/tablet/02_home_tablet_dark.png" width="48%" alt="Tablet Dark Mode" />
+  <img src="screenshots/framed/tablet/04_editor_tablet_centered_dock.png" width="48%" alt="Tablet Centered Dock" />
 </div>
 
-### Chrome OS & Large-Screen Workstation
+### 💻 Chrome OS & Desktop Workstation
 <div align="center">
   <img src="screenshots/framed/Chromebook/04_editor_workstation_dark_centered_dock.png" width="48%" alt="Chromebook Dark Workstation" />
   <img src="screenshots/framed/Chromebook/05_editor_workstation_light_centered_dock.png" width="48%" alt="Chromebook Light Workstation" />
@@ -110,54 +109,46 @@ CarvusMotion dynamically adapts its entire interface, navigation, and workspace 
 
 ---
 
-## Studio Powerhouse Features
+## 🚀 POWER-UPS & FEATURES (`v1.2.1`)
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>Carvus Effects Library — 588 Effects</h3>
-      Searchable, stackable catalog organized across <b>17 studio categories</b> with live intensity sliders and direct engine/panel routing:
+      <h3>🖼️ True Picture-Inside-Text &amp; Text FX</h3>
       <ul>
-        <li>Keying &amp; Roto (Chroma Key, Ultra Key, Roto Brush)</li>
-        <li>AI Effects &amp; Automatic Editing</li>
-        <li>Color Grading (Lumetri, Curves, LUTs, Split Toning)</li>
-        <li>Blur &amp; Focus • Glitch &amp; Distortion • Light &amp; Glow</li>
-        <li>Motion Graphics • Text Effects • 3D Effects</li>
-        <li>Tracking • Particles • Film Effects • 60 Transitions</li>
-        <li>Compositing • Shape Effects • Audio Effects • Filters</li>
+        <li><b>Media Fill (SRC_IN Mask)</b>: Clips any gallery photo <i>strictly inside</i> your bold text letters — transparent outside!</li>
+        <li><b>Cutout &amp; Cutout Neon</b>: Real hollow outline stencil letters with shadow &amp; glow</li>
+        <li><b>Quick FX Bar</b>: Color swatches, Glow, 3D Extrude, Glitch, Gradient, Shadow, Outline &amp; Pulse</li>
+        <li><b>36 Bundled Fonts</b> + Fire Glow, Chrome, Hologram &amp; Cutout Mask presets</li>
       </ul>
     </td>
     <td width="50%" valign="top">
-      <h3>Chrome OS Desktop + 3D / Blender Studio</h3>
+      <h3>🎞️ CARVUS STOCK (Live Pixabay)</h3>
       <ul>
-        <li>Floating dot-grid <b>Carvus Motion</b> launcher (Light &amp; Dark)</li>
-        <li>Full desktop menu bar (<code>File</code> · <code>Edit</code> · <code>Timeline</code> · <code>Playback</code> · <code>Media</code> · <code>Composition</code> · <code>View</code> · <code>Window</code> · <code>Help</code>)</li>
-        <li>Segmented <b>Video | 3D / Blender</b> preview switcher</li>
-        <li>Interactive drag-to-orbit 3D viewport (Cube, Pyramid, Diamond, Solid/Wireframe, Dark/Light BG)</li>
-        <li>Hardware shortcuts: <code>Space</code>, <code>J/K/L</code>, <code>S</code>, <code>Ctrl+Z</code>, <code>Ctrl+Shift+Z</code></li>
-        <li>Animated <b>Black Rods</b> shutter highlight overlay</li>
+        <li>Built right into the editor's <b><code>Stock</code></b> tab on Phone, Tablet &amp; Chrome OS</li>
+        <li>Real <b>Photos</b>, <b>Videos</b>, <b>Backgrounds</b>, <b>Illustrations</b>, <b>Textures</b> &amp; <b>Green Screen</b></li>
+        <li><b>Secure Vercel Proxy</b> — API key NEVER ships inside the APK</li>
+        <li><b>24h Cache</b> + <b>20 items / 20-min quota</b> with live <b>10-min cooldown</b> countdown</li>
       </ul>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>Typography, Color &amp; Sound</h3>
+      <h3>✨ 588 Effects • 17 Categories</h3>
       <ul>
-        <li><b>Text Studio</b>: 36 bundled fonts, quick FX bar (Separate Color, Glow, 3D Extrusion, Glitch VFX &amp; Animation, <b>Cutout</b>, <b>Cutout Neon</b>, <b>Gradient</b>, <b>Shadow</b>, <b>Outline</b>, <b>Pulse</b> &amp; true <b>Picture-Inside-Text Media Fill</b>), plus <i>Cutout Mask</i>, <i>Fire Glow</i>, <i>Chrome</i> &amp; <i>Hologram</i> presets</li>
-        <li><b>CARVUS STOCK (Pixabay)</b>: Real photos, videos, backgrounds, illustrations, textures &amp; green screens inside the editor <b>Stock</b> tab — securely proxied, 24h cached, with 20-item / 20-min quota + 10-min cooldown &amp; direct timeline import</li>
-        <li><b>Profile &amp; Updates</b>: 8 preset creator avatars + custom gallery photo avatar in Settings, and built-in <b>GitHub Auto-Update Checker</b></li>
-        <li><b>Color &amp; Audio Balance Studio</b>: 7 cinematic grades, Temperature, Tint, Saturation, Exposure, Contrast, Highlights, Shadows, Audio Level (0–200%), Mute &amp; Fade</li>
-        <li><b>200-Sound SFX Vault</b>: Categorized sound effects with instant preview and timeline drop</li>
+        <li>Keying &amp; Roto • AI Effects • Color Grading (Lumetri, LUTs)</li>
+        <li>Blur &amp; Focus • Glitch &amp; Distortion • Light &amp; Glow</li>
+        <li>Motion Graphics • Text FX • 3D Effects • Tracking</li>
+        <li>Particles • Film Looks • 60 Transitions • Compositing • Shapes • Audio • Filters</li>
       </ul>
     </td>
     <td width="50%" valign="top">
-      <h3>Canva Studio &amp; Smart Creator Tools</h3>
+      <h3>🧊 3D Studio, Updates &amp; Avatars</h3>
       <ul>
-        <li>Editable multi-layer templates, badges, stickers &amp; glass panels</li>
-        <li>Curated brand color palettes right inside the timeline</li>
-        <li><b>Carvus Liquid Dock</b>: Centered adaptive toolbar across every screen size</li>
-        <li>Quick access to Auto Subtitles, Beat Sync, Background Remover, Motion Tracking, Video Enhancer &amp; Keyframes</li>
-        <li>Dual-shape launcher icons: square &amp; circular</li>
+        <li><b>Video | 3D / Blender</b> drag-to-orbit viewport (Cube, Pyramid, Diamond)</li>
+        <li><b>Black-Rod Shutter Highlight</b> closing cinema bars overlay</li>
+        <li><b>In-App GitHub Auto-Updater</b> inside <i>Settings → App Updates</i></li>
+        <li><b>Profile Avatar Changer</b>: 8 preset gradient avatars + custom photo upload</li>
       </ul>
     </td>
   </tr>
@@ -165,39 +156,40 @@ CarvusMotion dynamically adapts its entire interface, navigation, and workspace 
 
 ---
 
-## Security & Privacy Architecture
+## 🛡️ SECURITY SHIELD
 
-CarvusMotion is engineered to protect both creators and their accounts:
-
-- **Cloud Authentication (`Carvus ID`)**: Live on **`https://carvus-id.vercel.app`** with **PKCE `S256`**, **single-use atomic code redemption**, **IP rate limiting**, **installation ID binding**, and **automatic offline fallback** when disconnected.
-- **Zero Client-Side Secrets**: Database credentials (`TURSO_AUTH_TOKEN`) and API keys live exclusively on the server — never inside the APK or browser bundle.
-- **Input & Database Safety**: Strict username regex (`^[a-zA-Z0-9._-]+$`), parameterized SQL queries (`@libsql/client`), ownership checks (`WHERE id = ? AND user_id = ?`), strict CSP headers, and zero `dangerouslySetInnerHTML`.
-- **Hardened Release APK**: Signed with RSA-2048 release key, **R8 obfuscated** (`-repackageclasses`, `-allowaccessmodification`), debug logs stripped (`android.util.Log`), **`android:allowBackup="false"`**, **`usesCleartextTraffic="false"`** in release builds, and `FileProvider` `exported="false"`.
-- **Safe Back Navigation**: Explicit `BackHandler` guards across Editor, Export, Settings, 3D Studio, Tactical Studio, Account, and Sign-In screens.
+```text
+[✓] RSA-2048 Signed Release APK          [✓] Zero API Keys in Client / APK
+[✓] R8 Obfuscation + Log Stripping       [✓] Server-Side Pixabay Proxy (24h Cache)
+[✓] android:allowBackup="false"          [✓] Parameterized SQL + Strict Username Regex
+[✓] HTTPS-Only Release Traffic           [✓] PKCE S256 Single-Use Atomic Auth Codes
+[✓] Safe BackHandler Navigation Guards   [✓] Zero Source Code or Secrets in GitHub
+```
 
 ---
 
-## Created By
-
 <div align="center">
 
-### **Aadil Fazal**
-*Independent Creator & Lead Developer — CarvusMotion*
+<!-- RETRO CREDITS -->
+<img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=20&duration=3200&pause=1000&color=FFE047&center=true&vCenter=true&width=640&lines=CRAFTED+INDEPENDENTLY+BY+AADIL+FAZAL;THANKS+FOR+CREATING+WITH+CARVUSMOTION+%E2%98%85" alt="Creator Credit" />
 
-<p>
-  <a href="https://github.com/Aadil-Fazal">
-    <img src="https://img.shields.io/badge/GitHub-Aadil--Fazal-09090D?style=for-the-badge&logo=github&logoColor=00D9E8" alt="GitHub" />
-  </a>
-  <a href="https://carvus-id.vercel.app">
-    <img src="https://img.shields.io/badge/Carvus_ID-carvus--id.vercel.app-006B78?style=for-the-badge&logo=vercel&logoColor=FFFFFF" alt="Carvus ID" />
-  </a>
-</p>
+<br/>
 
-<sub>CarvusMotion is an independent creative application made by Aadil Fazal to help creators everywhere edit, design, and bring imagination into motion.<br/>Open-source component notices are available inside the app under <i>Settings → Open-source licences</i>.</sub>
+<a href="https://github.com/Aadil-Fazal">
+  <img src="https://img.shields.io/badge/GITHUB-AADIL--FAZAL-09090D?style=for-the-badge&logo=github&logoColor=00D9E8" alt="GitHub" />
+</a>
+&nbsp;
+<a href="https://carvus-id.vercel.app">
+  <img src="https://img.shields.io/badge/CARVUS_ID-ONLINE-006B78?style=for-the-badge&logo=vercel&logoColor=FFFFFF" alt="Carvus ID" />
+</a>
 
 <br/><br/>
 
-<!-- Animated Wave Footer -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:BCA7F8,35:00D9E8,70:006B78,100:09090D&height=120&section=footer" width="100%" alt="CarvusMotion Footer" />
+<sub>CarvusMotion Android is an independent creative application made by <b>Aadil Fazal</b>.<br/>Open-source component notices are available in-app under <i>Settings → Open-source licences</i>.</sub>
+
+<br/><br/>
+
+<!-- ANIMATED RETRO WAVE FOOTER -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFE047,25:00D9E8,55:FF5E9C,80:2B1055,100:09090D&height=130&section=footer" width="100%" alt="CarvusMotion Footer" />
 
 </div>
