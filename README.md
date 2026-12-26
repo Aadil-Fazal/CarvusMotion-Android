@@ -20,7 +20,7 @@
 <!-- Status & Tech Badges -->
 <p>
   <a href="https://github.com/Aadil-Fazal/CarvusMotion-Android/releases/latest">
-    <img src="https://img.shields.io/badge/DOWNLOAD_APK-v1.0.0_SIGNED-00D9E8?style=for-the-badge&logo=android&logoColor=09090D" alt="Download APK" />
+    <img src="https://img.shields.io/badge/DOWNLOAD_APK-v1.1.0_SIGNED-00D9E8?style=for-the-badge&logo=android&logoColor=09090D" alt="Download APK" />
   </a>
   <a href="https://carvus-id.vercel.app">
     <img src="https://img.shields.io/badge/CARVUS_ID-LIVE_CLOUD_AUTH-34D399?style=for-the-badge&logo=vercel&logoColor=09090D" alt="Carvus ID Live" />
@@ -46,7 +46,7 @@
 
 | Package | Best For | Security | Download |
 |---|---|---|---|
-| **`CarvusMotion-release.apk`** | Direct install on Android phones, tablets & Chromebooks (`arm64-v8a`) | **Signed RSA-2048 • R8 Obfuscated • HTTPS Only** | [**Download APK (v1.0.0)**](https://github.com/Aadil-Fazal/CarvusMotion-Android/releases/latest) |
+| **`CarvusMotion-release.apk`** | Direct install on Android phones, tablets & Chromebooks (`arm64-v8a`) | **Signed RSA-2048 • R8 Obfuscated • HTTPS Only** | [**Download APK (v1.1.0)**](https://github.com/Aadil-Fazal/CarvusMotion-Android/releases/latest) |
 
 > **Tip:** On Android, enable *"Install unknown apps"* for your browser once when installing the APK directly. CarvusMotion supports **Android 10 through Android 16+** and works smoothly both **online with Carvus ID** (`https://carvus-id.vercel.app`) and **offline**.
 
@@ -143,7 +143,8 @@ CarvusMotion dynamically adapts its entire interface, navigation, and workspace 
     <td width="50%" valign="top">
       <h3>Typography, Color &amp; Sound</h3>
       <ul>
-        <li><b>Text Studio</b>: 36 bundled fonts, quick FX bar (Separate Color, Glow, 3D Extrusion, Glitch VFX &amp; Animation, Media Fill picker)</li>
+        <li><b>Text Studio</b>: 36 bundled fonts, quick FX bar (Separate Color, Glow, 3D Extrusion, Glitch VFX &amp; Animation, <b>Cutout Text</b> &amp; <b>Media Fill</b> mask), plus <i>Fire Glow</i>, <i>Chrome</i>, <i>Hologram</i> &amp; <i>Cutout Mask</i> presets</li>
+        <li><b>Profile &amp; Updates</b>: 8 preset creator avatars + custom gallery photo avatar in Settings, and built-in <b>GitHub Auto-Update Checker</b></li>
         <li><b>Color &amp; Audio Balance Studio</b>: 7 cinematic grades, Temperature, Tint, Saturation, Exposure, Contrast, Highlights, Shadows, Audio Level (0–200%), Mute &amp; Fade</li>
         <li><b>200-Sound SFX Vault</b>: Categorized sound effects with instant preview and timeline drop</li>
       </ul>
