@@ -20,7 +20,7 @@
 <!-- RETRO NEON CTA BUTTONS -->
 <p>
   <a href="https://github.com/Aadil-Fazal/CarvusMotion-Android/releases/latest">
-    <img src="https://img.shields.io/badge/%E2%96%B6%20DOWNLOAD%20APK-v1.3.0_SIGNED-00D9E8?style=for-the-badge&logo=android&logoColor=09090D" alt="Download APK" />
+    <img src="https://img.shields.io/badge/%E2%96%B6%20DOWNLOAD%20APK-v1.3.1_SIGNED-00D9E8?style=for-the-badge&logo=android&logoColor=09090D" alt="Download APK" />
   </a>
   &nbsp;
   <a href="https://carvus-id.vercel.app">
@@ -44,7 +44,7 @@
 
 ```text
 ╔══════════════════════════════════════════════════════════════════════╗
-║   ★  CARVUSMOTION ANDROID  //  EDITION v1.3.0  //  READY TO EDIT  ★  ║
+║   ★  CARVUSMOTION ANDROID  //  EDITION v1.3.1  //  READY TO EDIT  ★  ║
 ║   "Built independently by Aadil Fazal — zero fluff, pure motion."    ║
 ╚══════════════════════════════════════════════════════════════════════╝
 ```
